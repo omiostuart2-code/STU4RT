@@ -1,89 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>STUART HQ | Dream &bull; Create &bull; Inspire</title>
-<meta name="description" content="Rwothomio Stuart Joseph Cloth's personal digital command center — technology, AI, creativity and ideas.">
-<meta property="og:title" content="STUART HQ | Dream &bull; Create &bull; Inspire">
-<meta property="og:description" content="Rwothomio Stuart Joseph Cloth's personal digital command center — technology, AI, creativity and ideas.">
-<meta name="theme-color" content="#050816">
-<link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="STUART — Dream. Create. Inspire. A personal digital universe exploring technology, creativity and ideas.">
+  <title>STUART | Dream. Create. Inspire.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="has-welcome">
-<div id="welcome-screen">
-    <div class="welcome-inner">
-      <div class="welcome-dot"></div>
-      <div class="welcome-brand">STUART HQ</div>
-      <div class="welcome-line">INITIALIZING SYSTEM<span class="dots"></span></div>
-      <div class="welcome-bar"><div class="welcome-bar-fill"></div></div>
-      <div class="welcome-pct">0%</div>
-      <button class="welcome-skip">Skip &rarr;</button>
-    </div>
-  </div>
-<div class="bg-grid"></div>
-  <div class="bg-orb one"></div>
-  <div class="bg-orb two"></div>
-  <div class="bg-scanline"></div>
-<nav class="site-nav">
-    <a href="index.html" class="brand"><span class="dot"></span>STUART HQ</a>
-    <button class="nav-toggle" aria-label="Toggle menu">☰</button>
-    <div class="nav-links">
-      <a href="index.html" class="active">Home</a><a href="profile.html" class="">Profile</a><a href="toolkit.html" class="">Toolkit</a><a href="projects.html" class="">Projects</a><a href="blog.html" class="">Blog</a><a href="gallery.html" class="">Gallery</a><a href="socials.html" class="">Socials</a><a href="contact.html" class="">Contact</a>
-    </div>
-  </nav>
-<main>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Stuart home">STUART<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#home" class="active">Home</a><a href="#about">Profile</a><a href="#projects">Projects</a>
+      <a href="#studio">Creative Studio</a><a href="#journal">Journal</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-<div class="wrap">
-  <section class="hero">
-    <div>
-      <span class="eyebrow">STUART HQ // CREATIVE COMMAND CENTER</span>
-      <h1>DREAM.<br><span class="glow-cyan">CREATE.</span><br><span class="glow-violet">INSPIRE.</span></h1>
-      <p style="margin-top:20px; font-size:1.15rem; max-width:520px;">
-        My name is <b style="color:var(--text);">Rwothomio Stuart Joseph Cloth</b> &mdash; welcome to my web site.
-        This is my digital command center: a place where technology, artificial intelligence,
-        creativity, ideas and ambition come together and get built into something real.
-      </p>
-      <div class="btn-row">
-        <a href="projects.html" class="btn btn-primary">Explore My Work &rarr;</a>
-        <a href="profile.html" class="btn btn-ghost">Enter Profile</a>
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> PERSONAL DIGITAL UNIVERSE</div>
+        <p class="overline">WELCOME TO MY DIGITAL WORLD</p>
+        <h1>Dream. Create.<br><span>Inspire.</span></h1>
+        <p class="hero-text">I'm Stuart — a curious mind exploring technology, creativity and new possibilities. This is where my ideas become experiments, projects and stories.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↗</span></a><a class="button button-ghost" href="#about">Discover my story</a></div>
+        <div class="hero-note"><span class="line"></span> ALWAYS LEARNING. ALWAYS BUILDING.</div>
       </div>
-      <div class="status-row">
-        <span>SYSTEM <b>ONLINE</b></span>
-        <span>CREATIVE MODE <b>ACTIVE</b></span>
-        <span>BUILD STATUS <b>IN PROGRESS</b></span>
-        <span>MISSION <b>CREATE</b></span>
+      <div class="hero-visual" aria-label="Abstract digital universe artwork">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="core"><div class="core-inner">S<span>.</span></div></div>
+        <div class="float-card card-top"><span class="mini-icon">⌘</span><div><b>IDEAS</b><small>Start here</small></div></div>
+        <div class="float-card card-bottom"><span class="mini-icon">✳</span><div><b>POSSIBILITIES</b><small>Beyond limits</small></div></div>
+        <div class="visual-caption">FIG. 01 — THE CREATIVE MIND</div>
       </div>
-    </div>
-    <div class="orbit-frame">
-      <div class="orbit-ring"></div>
-      <img src="images/profile-main.jpg" alt="Stuart">
-    </div>
-  </section>
+    </section>
 
-  <section class="section">
-    <div class="section-head">
-      <span class="eyebrow">Quick Access</span>
-      <h2>Jump into HQ</h2>
-      <p>Every wing of the site now runs as its own room. Pick a door.</p>
-    </div>
-    <div class="card-grid">
-      <a href="profile.html" class="card"><span class="tag">01 / Identity</span><h3>Profile</h3><p>Who I am, what drives me, and the mission behind STUART HQ.</p><span class="link">Enter room &rarr;</span></a>
-      <a href="toolkit.html" class="card"><span class="tag">02 / Systems</span><h3>Toolkit</h3><p>The skills, stats and tools powering everything I build.</p><span class="link">Enter room &rarr;</span></a>
-      <a href="projects.html" class="card"><span class="tag">03 / Missions</span><h3>Projects</h3><p>Active missions in technology, AI, content and creative worlds.</p><span class="link">Enter room &rarr;</span></a>
-      <a href="blog.html" class="card"><span class="tag">04 / Log</span><h3>Blog</h3><p>Entries from the creative log &mdash; ideas, lessons, reflections.</p><span class="link">Enter room &rarr;</span></a>
-      <a href="gallery.html" class="card"><span class="tag">05 / Visuals</span><h3>Gallery</h3><p>A visual feed of moments, shoots and behind-the-scenes frames.</p><span class="link">Enter room &rarr;</span></a>
-      <a href="socials.html" class="card"><span class="tag">06 / Network</span><h3>Socials</h3><p>Every platform I'm active on, one tap away.</p><span class="link">Enter room &rarr;</span></a>
-    </div>
-  </section>
-</div>
+    <section class="intro-strip"><span>TECHNOLOGY</span><i>✳</i><span>CREATIVITY</span><i>✳</i><span>DISCOVERY</span><i>✳</i><span>INNOVATION</span></section>
 
-</main>
-<footer>
-    <div class="brand-line">STUART HQ // DREAM &bull; CREATE &bull; INSPIRE</div>
-    <div class="sys">&copy; 2026 Rwothomio Stuart Joseph Cloth &mdash; SYSTEM ONLINE, BUILDING THE FUTURE</div>
-  </footer>
-<script src="script.js"></script>
+    <section class="section about section-pad" id="about">
+      <div class="section-heading"><p class="overline">01 / THE PERSON</p><h2>A little about <span>me.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-mark"><span>ST</span><small>CURIOUS BY NATURE</small></div>
+        <div class="about-copy"><p class="large-copy">I believe every great creation begins with a question, an idea, or the courage to try.</p>
+          <p>I'm interested in how technology can help people create, learn and solve problems. I enjoy discovering new tools, experimenting with digital ideas and turning what I learn into something useful.</p>
+          <a class="text-link" href="#contact">Let's connect <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pad projects" id="projects">
+      <div class="section-heading"><p class="overline">02 / WHAT I'M BUILDING</p><h2>Ideas in <span>motion.</span></h2><p class="section-desc">A collection of projects, experiments and things I'm learning along the way.</p></div>
+      <div class="project-grid">
+        <article class="project-card featured"><div class="project-art art-ai"><span class="art-orb"></span><span class="art-label">AI / ASSISTANT</span><span class="art-symbol">✳</span></div><div class="project-info"><div class="project-meta">01 · IN DEVELOPMENT</div><h3>J.A.R.V.I.S.</h3><p>A personal AI assistant concept exploring helpful tools, memory and desktop workflows.</p><a href="#contact" class="text-link">Project notes ↗</a></div></article>
+        <article class="project-card"><div class="project-art art-video"><span class="art-label">VIDEO / CREATION</span><span class="art-symbol">▶</span></div><div class="project-info"><div class="project-meta">02 · EXPERIMENT</div><h3>Stuart AI Video Studio</h3><p>Exploring creative ways to turn ideas and stories into video.</p><a href="#contact" class="text-link">Project notes ↗</a></div></article>
+        <article class="project-card"><div class="project-art art-web"><span class="art-label">WEB / DESIGN</span><span class="art-symbol">⌘</span></div><div class="project-info"><div class="project-meta">03 · PERSONAL</div><h3>Digital Universe</h3><p>This website: a home for my identity, work, creative projects and discoveries.</p><a href="#contact" class="text-link">Project notes ↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="section studio section-pad" id="studio">
+      <div class="studio-panel"><div><p class="overline">03 / THE CREATIVE SIDE</p><h2>More than<br><span>technology.</span></h2><p>Creativity gives ideas a voice. Explore music, comedy, videos and other creative experiments.</p><a class="button button-primary" href="#contact">Explore collaborations ↗</a></div>
+        <div class="studio-list"><div><span>01</span><b>Love Note Records</b><small>Music & sound</small><i>↗</i></div><div><span>02</span><b>Comedy & Entertainment</b><small>Stories & laughter</small><i>↗</i></div><div><span>03</span><b>Visual Experiments</b><small>Design & video</small><i>↗</i></div></div>
+      </div>
+    </section>
+
+    <section class="section section-pad journal" id="journal">
+      <div class="section-heading"><p class="overline">04 / NOTES FROM THE JOURNEY</p><h2>Learning in <span>public.</span></h2><p class="section-desc">Small reminders from a journey of trying, learning and creating.</p></div>
+      <div class="journal-grid"><article><span>NOTE 001</span><h3>Start before you're ready.</h3><p>You don't need every answer before taking the first step.</p></article><article><span>NOTE 002</span><h3>Experiment. Learn. Improve.</h3><p>Every attempt can teach you something worth keeping.</p></article><article><span>NOTE 003</span><h3>Make ideas useful.</h3><p>The best creations do more than look impressive — they help someone.</p></article></div>
+    </section>
+
+    <section class="contact section section-pad" id="contact"><div class="contact-box"><p class="overline">05 / SAY HELLO</p><h2>Have an idea?<br><span>Let's make it real.</span></h2><p>Interested in technology, creativity or a good collaboration? Get in touch.</p><a class="button button-primary" href="mailto:hello@example.com">Email me ↗</a><small>Replace this placeholder email before publishing.</small></div></section>
+  </main>
+  <footer><a class="brand" href="#home">STUART<span>.</span></a><p>DREAM. CREATE. INSPIRE.</p><small>© <span id="year"></span> Stuart. Built with curiosity.</small></footer>
+  <script src="js/script.js"></script>
 </body>
 </html>
